@@ -63,7 +63,7 @@
 	"sites": [
 		{
 			"key": "豆瓣",
-			"name": "🍥┃豆瓣┃仅供测试🍥",
+			"name": "豆瓣┃用不了就点我换源或者搜索",
 			"type": 3,
 			"api": "csp_Douban",
 			"searchable": 0,
@@ -133,7 +133,7 @@
 		},
 		{
 			"key": "天天",
-			"name": "🧿┃天天┃秒播",
+			"name": "天天┃秒播",
 			"type": 3,
 			"api": "csp_TTian",
 			"searchable": 1,
