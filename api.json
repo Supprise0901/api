@@ -86,6 +86,13 @@
             "indexs": 1,
             "ext": "https://www.iyouhun.com/tv/json/json/douban.json"
         },
+        {
+            "key": "豆瓣",
+            "name": "豆瓣 • 首页",
+            "type": 3,
+            "api": "csp_Douban",
+            "searchable": 0
+        },
 		{
 			"key": "一曲肝肠断",
 			"name": "🇨🇳分享戏曲",
